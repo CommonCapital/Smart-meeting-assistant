@@ -2,6 +2,7 @@
 import { Call, CallControls, SpeakerLayout, StreamCall, useStreamVideoClient } from '@stream-io/video-react-sdk'
 import React, { useEffect, useRef, useState } from 'react'
 import "@stream-io/video-react-sdk/dist/css/styles.css";
+import TranscriptPanel from './TranscriptPanel';
 const MeetingRoom = ({callId, onLeave, userId}: any) => {
     const client = useStreamVideoClient();
 const [call, setCall] = useState<Call | null>(null);
@@ -95,7 +96,7 @@ try {
        
     </div>
     <div className='bg-gray-800 rounded-2xl border border-gray-700 overflow-hidden shadow-2xl'>
-        Transcripts
+        <TranscriptPanel />
     </div>
 </div>
 </div>
